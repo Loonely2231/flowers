@@ -98,3 +98,16 @@ container.addEventListener('touchend', function(event){
         close();
     }
 })
+
+let links = document.querySelectorAll('.scroll');
+let targetID;
+links.forEach(function(link){
+    link.addEventListener('click', function(event){
+        event.preventDefault();
+        targetID = link.getAttribute('href');
+        document.querySelector(targetID).scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        });
+    })
+})

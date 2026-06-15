@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>Flowers</title>
 </head>
 <body>
 <header>
     <div class="logo">flowers</div>
     <div class="menu">
-        <div class="menu_item">Главная</div>
-        <div class="menu_item">Каталог</div>
-        <div class="menu_item">Услуги</div>
-        <div class="menu_item">Контакты</div>
+        <div class="menu_item"><a href="#banner" class="scroll">Главная</a></div>
+        <div class="menu_item"><a href="#services" class="scroll">Услуги</a></div>
+        <div class="menu_item"><a href="#catalog" class="scroll">Каталог</a></div> 
+        <div class="menu_item"><a href="#contacts" class="scroll">Заказать</a></div>
     </div>
     <div class="menu_small_icon">
         <div class="stick"></div>
@@ -40,7 +40,7 @@
 </header>
 
 <main>
-    <section class="banner">
+    <section class="banner" id="banner">
         <div class="banner-text">
             <h1>Свежие цветы для любого случая</h1>
             <p>Цветы — это язык чувств, который понятен без слов. Доверьте нам сказать за вас самое важное: мы создадим идеальный букет и доставим его вовремя, чтобы ваши эмоции обрели цветочный облик.</p>
@@ -57,7 +57,7 @@
             <img src="images/flower_banner.png" alt="">
         </div>
     </section>
-    <section class="services">
+    <section class="services" id="services">
         <ul>
             <li><img src="images/mobile-payment_2.png" alt=""> <p class="service-title">Мобильный платеж</p> <p>Различные способы оплаты: онлай, наличные, карта.</p></li>
             <li><img src="images/fast-delivery 2.png" alt=""> <p class="service-title">Быстрая доставка</p> <p>Мы используем только надежные службы доставки.</p></li>   
@@ -65,7 +65,7 @@
             <li><img src="images/selection 2.png" alt=""> <p class="service-title">Поможем с выбором цветов</p> <p>Подберем вам букет под любое событие.</p></li> 
         </ul>
     </section>
-    <section class="catalog">
+    <section class="catalog" id="catalog">
         <div class="catalog-title">
             <h2>Наши лучшие <br> букеты</h2>
             <p>Помимо того что имеется в каталоге мы собираем букеты под заказ.</p>
@@ -90,7 +90,7 @@
     </section>
 </main>
 <footer>
-    <div class="contacts">
+    <div class="contacts" id="contacts">
         <div class="contacts-item">
             <img src="images/Vector.png">
             <p>+7 (999) 999-99-99</p>
