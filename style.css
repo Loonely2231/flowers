@@ -302,6 +302,41 @@ footer{
     gap: 15px;
 }
 
+/* СТИЛИ КОРЗИНЫ */
+.cart-item {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 50px;
+}
+
+.cart-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 20px 135px;
+}
+
+.total-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 15px;
+    padding: 25px 135px;
+}
+
+.total-container input {
+    font-size: 20px;
+    padding: 8px 16px;
+    font-family: var(--font1);
+    background-color: var(--secondary-color);
+    border: none;
+}
+
+
 @media (max-width: 650px) {
     .menu {
         display: none;
@@ -380,7 +415,7 @@ footer{
         flex-direction: column;
         align-items: center;
         justify-content: center;
-        width: 100%;
+        width: calc(100% - 40px);
         padding: 20px;
         text-align: center;
     }
@@ -398,5 +433,17 @@ footer{
         padding:20px;
         width: calc(100% - 40px);
     }
+
+    .catalog ul {
+        padding: 20px;
+        width: calc(100% - 40px);
+    }
+    .catalog li{
+        width: 100%;
+    }
+     .catalog img{
+        width: 100%;
+    }
+
 
 }

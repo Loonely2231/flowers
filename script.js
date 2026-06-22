@@ -1,9 +1,4 @@
 let buttons = document.querySelectorAll('.catalog input')
-buttons.forEach(function(btn){
-    btn.addEventListener('click', function(){
-        alert('Букет добавлен в корзину')
-    })
-})
 
 function handle() {
      let inputs = document.querySelectorAll("input");
